@@ -1,0 +1,22 @@
+{
+  "experiment": "balanced_top2_attn",
+  "trainable_params": 814852,
+  "best_epoch": 2,
+  "train_time_sec": 1116.3,
+  "test_acc": 0.9368421052631579,
+  "test_ci95": 0.005468853611061062,
+  "test_loss": 0.18231568220414612,
+  "ece": 0.010856809341593766,
+  "adv_acc": 0.6744736842105263,
+  "adv_drop_pp": -26.236842105263158,
+  "latency_p50_ms": 30.215890999897965,
+  "latency_p95_ms": 31.034341699842116,
+  "peak_vram_mb": 616.90966796875,
+  "routing_entropy": 0.9935843580053143,
+  "expert_loads": [
+    0.221,
+    0.299,
+    0.262,
+    0.218
+  ]
+}
