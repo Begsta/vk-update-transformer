@@ -1,0 +1,22 @@
+{
+  "experiment": "naive_modora_attn",
+  "trainable_params": 814852,
+  "best_epoch": 3,
+  "train_time_sec": 1094.1,
+  "test_acc": 0.9417105263157894,
+  "test_ci95": 0.005267481932551228,
+  "test_loss": 0.17593676217292484,
+  "ece": 0.011030858213964236,
+  "adv_acc": 0.6872368421052631,
+  "adv_drop_pp": -25.44736842105263,
+  "latency_p50_ms": 29.385377000153312,
+  "latency_p95_ms": 30.235948400149937,
+  "peak_vram_mb": 354.36181640625,
+  "routing_entropy": 0.996877028318997,
+  "expert_loads": [
+    0.226,
+    0.232,
+    0.285,
+    0.256
+  ]
+}

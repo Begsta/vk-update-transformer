@@ -1,0 +1,17 @@
+{
+  "experiment": "baseline_dora_attn",
+  "trainable_params": 750340,
+  "best_epoch": 3,
+  "train_time_sec": 606.2,
+  "test_acc": 0.939078947368421,
+  "test_ci95": 0.0053775446720558525,
+  "test_loss": 0.17736473685816714,
+  "ece": 0.009931202491647324,
+  "adv_acc": 0.7081578947368421,
+  "adv_drop_pp": -23.09210526315789,
+  "latency_p50_ms": 16.969418500025313,
+  "latency_p95_ms": 17.107856550012457,
+  "peak_vram_mb": 333.650390625,
+  "routing_entropy": null,
+  "expert_loads": null
+}
