@@ -12,7 +12,7 @@
 | --- | --- | --- |
 | **Станислав Бегдаш** | [`Begdash/`](./Begdash) | Реализация `DoRALinear` с нуля на PyTorch (вариант с `detach()` нормы по §4.3), проверка градиентов и слияния весов (`to_linear()`), синтетика и полное дообучение DistilBERT на AG News |
 | **Андрей Павлинич** | [`student_pavlinich/`](./student_pavlinich) | Исследование стратегий инициализации вектора масштаба $m$ (`norm`, `ones`, `random`, `constant=0.5`) на базе `peft` |
-| **Сергей Кубанов** | [`student_kubanov/`](./student_kubanov) | Абляционный анализ DoRA vs LoRA: необходимость нормировки (`lora_scale`), альтернативные нормы (`L1`, `L2`, `L∞`, `RMS`), параметризация и lr для `magnitude` (`dora_log`, `mag_lr`, `mag_wd`), анализ корреляции $\Delta M / \Delta D$ |
+| **Сергей Кубанов** | [`student_kubanov/`](./student_kubanov) | Абляционный анализ DoRA vs LoRA на DistilBERT (AG News) и синтетических задачах: необходимость нормировки (`lora_scale`), альтернативные нормы (`L1`, `L2`, `L∞`, `RMS`), лог-параметризация `magnitude` ($m = m_0 e^{s}$, `dora_log`), отдельные lr и weight decay для `magnitude` (`mag_lr`, `mag_wd`), проверка корреляции ΔM/ΔD из статьи. |
 | **Лука Чоботов** | [`chobotov-modora-deepseek/`](./chobotov-modora-deepseek) | Разработка векторизованного **Mixture-of-DoRA (MoDoRA)** (`naive`, `balanced_top2`, `deepseek` с shared-экспертом), сравнение точек встраивания (`q/v`, `qkvo`, `ffn`), оценка калибровки (`ECE`), adversarial-устойчивости, latency и `Expert Knock-out` |
 
 ---
